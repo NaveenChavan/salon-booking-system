@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/salon-booking-system/static/css/main.96c899f8.css",
+    "main.js": "/salon-booking-system/static/js/main.1af0f4bd.js",
+    "index.html": "/salon-booking-system/index.html",
+    "main.96c899f8.css.map": "/salon-booking-system/static/css/main.96c899f8.css.map",
+    "main.1af0f4bd.js.map": "/salon-booking-system/static/js/main.1af0f4bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96c899f8.css",
+    "static/js/main.1af0f4bd.js"
+  ]
+}
